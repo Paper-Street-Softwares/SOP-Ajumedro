@@ -148,7 +148,7 @@ function HeroTemplateNovo({
                 {content.texts.hero.subtitle}
               </p>
 
-              <div className="font-secondFont">
+              <div className={`font-secondFont font-extralight ${textOpacity}`}>
                 <ul>
                   <li> • Defesa ética e administrativa no CRM e CFM</li>
                   <li> • Atuação civil, penal e trabalhista</li>
