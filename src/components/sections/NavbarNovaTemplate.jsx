@@ -71,27 +71,33 @@ function NavbarNovaTemplate({
           <div
             className={`flex flex-col z-20 relative  ${
               isScrolled
-                ? 'w-[10%] tablet1:w-[15%] tablet2:w-[10%] desktop1:w-[6%] desktop2:w-[15%] desktop3:w-[8%] transition-all duration-700'
-                : 'py-3 w-[15%] tablet1:w-[20%] tablet2:w-[15%] desktop1:w-[10%] desktop3:w-[10%] transition-all duration-700'
+                ? 'w-[30%] h-[60px] tablet1:w-[20%] desktop1:w-[10%] transition-all duration-700'
+                : 'py-3 w-[60%] h-[100px] tablet1:w-[30%] desktop1:w-[20%] desktop1:h-[110px] desktop2:w-[15%] desktop2:h-[110px] transition-all duration-700'
             }`}
           >
-            {' '}
-            <img
-              src={content.texts.navbar.logo.img}
-              alt={content.texts.navbar.logo.alt}
-              className="w-[100%] desktop1:hidden"
-              width={139}
-              height={139}
-              fetchPriority="high"
-            />
-            <img
-              src={content.texts.navbar.logo.imgDesktop}
-              alt={content.texts.navbar.logo.alt}
-              className="w-[100%] hidden desktop1:flex"
-              width={350}
-              height={351}
-              fetchPriority="high"
-            />
+            <a
+              className="cursor-pointer w-[100%] h-[80px] desktop1:h-[110px] flex items-center overflow-hidden"
+              href="/"
+              onClick={() => window.location.reload()}
+              aria-label="recarregar página"
+            >
+              <img
+                src={content.texts.navbar.logo.img}
+                alt={content.texts.navbar.logo.alt}
+                className="desktop1:hidden w-fit max-h-full object-contain flex"
+                width={139}
+                height={139}
+                fetchPriority="high"
+              />
+              <img
+                src={content.texts.navbar.logo.imgDesktop}
+                alt={content.texts.navbar.logo.alt}
+                className="hidden desktop1:flex w-fit max-h-full object-contain"
+                width={350}
+                height={351}
+                fetchPriority="high"
+              />
+            </a>
           </div>
 
           {/* Desktop Nav */}
